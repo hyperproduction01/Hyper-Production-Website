@@ -3,6 +3,7 @@ const toggle = document.getElementById("themeToggle");
 const menuToggle = document.getElementById("menuToggle");
 const nav = document.querySelector(".nav");
 const langToggle = document.getElementById("langToggle");
+let currentUser = null;
 
 const translations = {
   en: {
@@ -137,8 +138,6 @@ if (glow) {
 }
 
 // Discord OAuth2 (HttpOnly Cookie Session via Express Backend)
-let currentUser = null;
-
 function renderAuthSlot() {
   const slot = document.getElementById("authSlot");
   if (!slot) return;
