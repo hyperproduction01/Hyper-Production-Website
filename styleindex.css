@@ -162,13 +162,6 @@ html[data-theme="dark"] .footer-brand img { filter: none; }
 .btn:hover { transform: translateY(-3px); }
 .btn-primary { background: var(--text); color: var(--bg); }
 .btn-ghost { border: 1px solid var(--line); }
-.btn-discord {
-  background: #5865f2;
-  color: #ffffff;
-  border: 1px solid #5865f2;
-  cursor: pointer;
-}
-.btn-discord:hover { opacity: .92; }
 .hero-meta { position: absolute; right: 8vw; bottom: 38px; display: flex; gap: 25px; color: var(--muted); font-size: 9px; letter-spacing: .18em; }
 .scroll-hint { position: absolute; left: 8vw; bottom: 38px; color: var(--muted); font-size: 9px; letter-spacing: .18em; }
 .scroll-hint span { margin-left: 8px; }
@@ -435,24 +428,24 @@ html[data-theme="light"] .site-header .theme-toggle {
   flex-shrink: 0;
 }
 
-.auth-btn {
+.auth-icon-btn {
+  width: 36px;
   height: 36px;
-  padding: 0 16px;
-  border-radius: 999px;
-  border: 1px solid #5865f2;
-  background: #5865f2;
-  color: #ffffff;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: .12em;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
-  white-space: nowrap;
-  transition: transform .2s ease, opacity .2s ease;
+  transition: transform .2s ease, border-color .2s ease, background .2s ease;
 }
 
-.auth-btn:hover {
+.auth-icon-btn:hover {
   transform: translateY(-1px);
-  opacity: .92;
+  border-color: var(--text);
 }
 
 .auth-user {
