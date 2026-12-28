@@ -162,6 +162,13 @@ html[data-theme="dark"] .footer-brand img { filter: none; }
 .btn:hover { transform: translateY(-3px); }
 .btn-primary { background: var(--text); color: var(--bg); }
 .btn-ghost { border: 1px solid var(--line); }
+.btn-discord {
+  background: #5865f2;
+  color: #ffffff;
+  border: 1px solid #5865f2;
+  cursor: pointer;
+}
+.btn-discord:hover { opacity: .92; }
 .hero-meta { position: absolute; right: 8vw; bottom: 38px; display: flex; gap: 25px; color: var(--muted); font-size: 9px; letter-spacing: .18em; }
 .scroll-hint { position: absolute; left: 8vw; bottom: 38px; color: var(--muted); font-size: 9px; letter-spacing: .18em; }
 .scroll-hint span { margin-left: 8px; }
